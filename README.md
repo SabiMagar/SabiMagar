@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Sabi Rana Magar</h1>
 <h3 align="center">A passionate full stack developer from Nepal</h3>
 
-<p align="left"> <img src="https://avatars.githubusercontent.com/u/189739632?s=400&u=f7dc5f31f20e149f5ed0b1b29c7d912d64ee8203&v=4" alt="sabimagar" /> </p>
+<p align="center"> <img src="https://avatars.githubusercontent.com/u/189739632?s=400&u=f7dc5f31f20e149f5ed0b1b29c7d912d64ee8203&v=4" alt="sabimagar" /> </p>
 
 - 🔭 I’m currently working on [Easy Park](https://github.com/SabiMagar/easypark)
 
