@@ -1,9 +1,7 @@
 <h1 align="center">Hi 👋, I'm Sabi Rana Magar</h1>
 <h3 align="center">A passionate full stack developer from Nepal</h3>
 
-<p align="left"> <img src="https://drive.google.com/file/d/1FMRO9NhXK_NUwMvBcb7LAagfdfJdw8gn/view?usp=sharing" alt="sabimagar" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sabimagar" alt="sabimagar" /></a> </p>
+<p align="left"> <img src="https://avatars.githubusercontent.com/u/189739632?s=400&u=f7dc5f31f20e149f5ed0b1b29c7d912d64ee8203&v=4" alt="sabimagar" /> </p>
 
 - 🔭 I’m currently working on [Easy Park](https://github.com/SabiMagar/easypark)
 
