@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Sabi Rana Magar</h1>
 <h3 align="center">A passionate full stack developer from Nepal</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sabimagar&label=Profile%20views&color=0e75b6&style=flat" alt="sabimagar" /> </p>
+<p align="left"> <img src="https://drive.google.com/file/d/1FMRO9NhXK_NUwMvBcb7LAagfdfJdw8gn/view?usp=sharing" alt="sabimagar" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sabimagar" alt="sabimagar" /></a> </p>
 
